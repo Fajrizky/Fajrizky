@@ -1,8 +1,8 @@
-![Fajrizky — software engineer building tools for the AI-coding era](assets/hero-dark.svg#gh-dark-mode-only) ![Fajrizky — software engineer building tools for the AI-coding era](assets/hero-light.svg#gh-light-mode-only)
+![Fajrizky — software engineer building tools and worlds for the AI-coding era](assets/hero-dark.svg#gh-dark-mode-only) ![Fajrizky — software engineer building tools and worlds for the AI-coding era](assets/hero-light.svg#gh-light-mode-only)
 
 <p align="center">
   <a href="https://github.com/Fajrizky/opencode-mobile-control"><img src="assets/work-mobile.svg" width="49%" alt="opencode-mobile-control — OpenCode plugin and PWA for driving sessions from your phone"></a>
-  <a href="https://github.com/Fajrizky/chartogne-taillet-clone"><img src="assets/work-chartogne.svg" width="49%" alt="chartogne-taillet-clone — local mirror and technical teardown of a Three.js and GSAP editorial site"></a>
+  <a href="https://github.com/Fajrizky/blok-m-3d"><img src="assets/work-blokm.svg" width="49%" alt="blok-m-3d — 1:1 3D rebuild of Kelurahan Melawai / Blok M from OpenStreetMap using Vue 2 and Three.js"></a>
 </p>
 
 <p align="center">

@@ -95,15 +95,19 @@ const WORK = [
     glow: '#D6FF3F',
   },
   {
-    file: 'work-chartogne.svg',
+    file: 'work-blokm.svg',
     index: '02',
-    category: 'WEB EXPERIMENT',
+    category: '3D CARTOGRAPHY',
     accent: '#FF8A4C',
     accentInk: '#1B0C05',
-    title: 'chartogne-taillet-clone',
-    href: 'https://github.com/Fajrizky/chartogne-taillet-clone',
-    desc: ['A local mirror and frame-by-frame', 'teardown of a Three.js x GSAP', 'editorial site.'],
-    tags: ['VUE 2', 'THREE.JS', 'GSAP', 'HOWLER'],
+    title: 'blok-m-3d',
+    href: 'https://github.com/Fajrizky/blok-m-3d',
+    desc: [
+      'A 1:1 3D rebuild of Kelurahan Melawai /',
+      'Blok M from OpenStreetMap — 1,120',
+      'buildings, 381 streets, 4 locales.',
+    ],
+    tags: ['VUE 2', 'THREE.JS', 'OPENSTREETMAP', 'ZERO-DEP'],
     glow: '#FF8A4C',
   },
 ];
@@ -207,7 +211,7 @@ function buildHero(themeName) {
 
   const tickerItems = [
     'RUST', 'GO', 'TYPESCRIPT', 'JAVASCRIPT', 'PHP', 'PYTHON', 'OPENCODE',
-    'THREE.JS', 'LARAVEL', 'NESTJS', 'REACT', 'DOCKER', 'GIT',
+    'THREE.JS', 'WEBGL', 'LARAVEL', 'NESTJS', 'REACT', 'DOCKER', 'GIT',
   ];
   const sep = '  /  ';
   const ticker = tickerItems.join(sep) + sep;
@@ -230,7 +234,7 @@ function buildHero(themeName) {
   const chipW2 = Math.ceil(16 + chipText2.length * chipStride + 16);
   const chip2X = 56 + chipW1 + 12;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-label="Fajrizky — software engineer building tools for the AI-coding era">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-label="Fajrizky — software engineer building tools and worlds for the AI-coding era">
 <style>
 ${fontCss(fonts)}
 ${COMMON_CSS}
@@ -277,7 +281,7 @@ ${COMMON_CSS}
 
   <!-- tagline -->
   <text x="56" y="244" class="serif" font-size="41" font-style="italic">
-    <tspan fill="${c.text}">Building tools for the </tspan><tspan fill="${c.accent}">AI-coding era.</tspan>
+    <tspan fill="${c.text}">Building tools and worlds for the </tspan><tspan fill="${c.accent}">AI-coding era.</tspan>
   </text>
 
   <!-- status chips -->
@@ -475,69 +479,105 @@ function buildWorkMobile(work) {
   return cardFrame(a, 'cardGlow', body);
 }
 
-function contourLoop(cx, cy, r, phase, wobble) {
-  const pts = [];
-  const N = 12;
-  for (let i = 0; i < N; i++) {
-    const t = (i / N) * Math.PI * 2;
-    const rr = r * (1 + wobble * Math.sin(3 * t + phase) + wobble * 0.45 * Math.sin(5 * t - phase * 1.7));
-    pts.push([cx + Math.cos(t) * rr, cy + Math.sin(t) * rr]);
-  }
-  // Catmull-Rom to cubic Bezier closed path
-  const fmt = (n) => Number(n.toFixed(1));
-  let d = `M${fmt(pts[0][0])} ${fmt(pts[0][1])}`;
-  for (let i = 0; i < N; i++) {
-    const p0 = pts[(i - 1 + N) % N];
-    const p1 = pts[i];
-    const p2 = pts[(i + 1) % N];
-    const p3 = pts[(i + 2) % N];
-    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
-    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
-    d += `C${fmt(c1[0])} ${fmt(c1[1])} ${fmt(c2[0])} ${fmt(c2[1])} ${fmt(p2[0])} ${fmt(p2[1])}`;
-  }
-  return d + 'Z';
-}
-
-function buildWorkChartogne(work) {
+function buildWorkBlokM(work) {
   const a = work.accent;
-  const cx = 474;
-  const cy = 228;
-  const loops = [
-    { r: 86, phase: 0.4, wobble: 0.10, op: 0.42, w: 1.1 },
-    { r: 74, phase: 1.3, wobble: 0.11, op: 0.55, w: 1.2 },
-    { r: 62, phase: 2.1, wobble: 0.12, op: 0.72, w: 1.3 },
-    { r: 49, phase: 0.8, wobble: 0.12, op: 0.95, w: 1.5 },
-    { r: 36, phase: 1.8, wobble: 0.12, op: 0.8, w: 1.2 },
-    { r: 23, phase: 2.8, wobble: 0.10, op: 0.65, w: 1.1 },
-  ];
-  const contours = loops
-    .map((l) => `<path d="${contourLoop(cx, cy, l.r, l.phase, l.wobble)}" fill="none" stroke="${a}" stroke-opacity="${l.op}" stroke-width="${l.w}" stroke-linejoin="round"/>`)
-    .join('\n    ');
+  const lime = '#D6FF3F';
+  const cx = 470;
+  const cy = 284;
+  const hw = 17;
+  const hh = 8.5;
+  const hScale = 1.12;
+  const fmt = (n) => Number(n.toFixed(1));
+  const P = (u, v, z = 0) => [cx + (u - v) * hw, cy + (u + v) * hh - z];
+  const poly = (pts) => pts.map(([x, y]) => `${fmt(x)},${fmt(y)}`).join(' ');
+
+  // OpenStreetMap-inspired Melawai / Blok M massing: 5x5 blocks,
+  // cross streets, green pockets, and a taller centre tower.
+  const heights = {
+    '-2,-2': 26, '-1,-2': 42, '0,-2': 64, '1,-2': 46, '2,-2': 20,
+    '-2,-1': 32, '-1,-1': 56, '0,-1': 80, '1,-1': 50, '2,-1': 24,
+    '-2,0': 38, '-1,0': 66, '0,0': 98, '1,0': 70, '2,0': 30,
+    '-2,1': 24, '-1,1': 50, '0,1': 60, '1,1': 42, '2,1': 18,
+    '-2,2': 16, '-1,2': 26, '0,2': 32, '1,2': 22,
+  };
+  const blocks = Object.entries(heights)
+    .map(([key, h]) => {
+      const [u, v] = key.split(',').map(Number);
+      return { u, v, h: h * hScale };
+    })
+    .sort((p, q) => p.u + p.v - (q.u + q.v) || p.u - q.u);
+
+  const s = 0.31;
+  const buildings = blocks
+    .map(({ u, v, h }) => {
+      const [nx, ny] = P(u - s, v - s);
+      const [ex, ey] = P(u + s, v - s);
+      const [sx, sy] = P(u + s, v + s);
+      const [wx, wy] = P(u - s, v + s);
+      const nT = [nx, ny - h];
+      const eT = [ex, ey - h];
+      const sT = [sx, sy - h];
+      const wT = [wx, wy - h];
+      const isCenter = u === 0 && v === 0;
+      const topFill = isCenter ? '#F5E8DC' : a;
+      const topOp = isCenter ? 0.95 : 0.72 + (h / (98 * hScale)) * 0.24;
+      return `<g>
+    <polygon points="${poly([[wx, wy], [sx, sy], sT, wT])}" fill="#883A1B" fill-opacity="0.94"/>
+    <polygon points="${poly([[sx, sy], [ex, ey], eT, sT])}" fill="#BC5528" fill-opacity="0.94"/>
+    <polygon points="${poly([nT, eT, sT, wT])}" fill="${topFill}" fill-opacity="${topOp.toFixed(2)}" stroke="#FFD3B5" stroke-opacity="0.45" stroke-width="0.8" stroke-linejoin="round"/>
+  </g>`;
+    })
+    .join('\n');
+
+  // Ground plate: visible map rim + street lanes + two lime parks.
+  const gExt = 2.65;
+  const N = P(-gExt, -gExt);
+  const E = P(gExt, -gExt);
+  const S = P(gExt, gExt);
+  const W = P(-gExt, gExt);
+  let streets = '';
+  for (const i of [-1.5, -0.5, 0.5, 1.5]) {
+    const a1 = P(i, -gExt);
+    const b1 = P(i, gExt);
+    const c1 = P(-gExt, i);
+    const d1 = P(gExt, i);
+    streets += `<line x1="${fmt(a1[0])}" y1="${fmt(a1[1])}" x2="${fmt(b1[0])}" y2="${fmt(b1[1])}" stroke="${a}" stroke-opacity="0.20" stroke-width="1.1"/>
+    <line x1="${fmt(c1[0])}" y1="${fmt(c1[1])}" x2="${fmt(d1[0])}" y2="${fmt(d1[1])}" stroke="${a}" stroke-opacity="0.20" stroke-width="1.1"/>`;
+  }
+
+  const park = (u, v) => {
+    const ps = 0.31;
+    const pts = [P(u - ps, v - ps), P(u + ps, v - ps), P(u + ps, v + ps), P(u - ps, v + ps)];
+    const [mx, my] = P(u, v);
+    return `<g>
+    <polygon points="${poly(pts)}" fill="${lime}" fill-opacity="0.14" stroke="${lime}" stroke-opacity="0.5" stroke-width="0.9" stroke-linejoin="round"/>
+    <circle cx="${fmt(mx - 3)}" cy="${fmt(my - 1)}" r="2.1" fill="${lime}" fill-opacity="0.65"/>
+    <circle cx="${fmt(mx + 4)}" cy="${fmt(my + 2)}" r="1.6" fill="${lime}" fill-opacity="0.5"/>
+  </g>`;
+  };
+  const parks = park(2, 2) + park(-2, 2);
+
+  const topY = P(0, 0, 98 * hScale)[1];
 
   const art = `
-  <circle cx="${cx}" cy="${cy}" r="86" fill="none" stroke="${a}" stroke-opacity="0.35" stroke-width="1.1"/>
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="70s" repeatCount="indefinite"/>
-    <circle cx="${cx}" cy="${cy}" r="96" fill="none" stroke="${a}" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 8" stroke-linecap="round"/>
-  </g>
-  <g clip-path="url(#contourClip)">
-    ${contours}
-  </g>
-  <circle cx="${cx + 10}" cy="${cy - 14}" r="4" fill="${a}"/>
-  <circle cx="${cx + 10}" cy="${cy - 14}" r="4" fill="none" stroke="${a}" stroke-width="1">
-    <animate attributeName="r" values="4;16;4" dur="3.6s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.8;0;0.8" dur="3.6s" repeatCount="indefinite"/>
+  <polygon points="${poly([N, E, S, W])}" fill="#1B1410" stroke="#5C3D2B" stroke-width="1.1" stroke-linejoin="round"/>
+  ${streets}
+  ${parks}
+  ${buildings}
+  <circle cx="${cx}" cy="${fmt(topY)}" r="3.6" fill="#F5E8DC"/>
+  <circle cx="${cx}" cy="${fmt(topY)}" r="3.6" fill="none" stroke="${a}" stroke-width="1.2">
+    <animate attributeName="r" values="3.6;16;3.6" dur="3.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0;0.9" dur="3.8s" repeatCount="indefinite"/>
   </circle>
-  ${plusMark(406, 168, '#F5F3ED', 0.4, 4)}
-  ${plusMark(552, 300, '#F5F3ED', 0.4, 4)}`;
+  ${plusMark(380, 242, '#F5F3ED', 0.32, 4)}
+  ${plusMark(558, 202, '#F5F3ED', 0.28, 4)}`;
 
   const body = `
   ${cardTopRow(work.index, work.category, a)}
   ${cardTitleDesc(work)}
   ${art}
   ${tagChips(work.tags, a)}`;
-  const defsExtra = `<clipPath id="contourClip"><circle cx="${cx}" cy="${cy}" r="86"/></clipPath>`;
-  return cardFrame(a, 'cardGlow', body, defsExtra);
+  return cardFrame(a, 'cardGlow', body);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -804,7 +844,7 @@ async function main() {
   writeAsset('hero-dark.svg', buildHero('dark'));
   writeAsset('hero-light.svg', buildHero('light'));
   writeAsset('work-mobile.svg', buildWorkMobile(WORK[0]));
-  writeAsset('work-chartogne.svg', buildWorkChartogne(WORK[1]));
+  writeAsset('work-blokm.svg', buildWorkBlokM(WORK[1]));
   writeAsset('toolbox.svg', buildToolbox());
   writeAsset('badge-linkedin.svg', buildBadge({ icon: 'linkedin', label: 'in/fajrizkydiputra' }));
   writeAsset('badge-github.svg', buildBadge({ icon: 'github', label: 'github.com/Fajrizky' }));
