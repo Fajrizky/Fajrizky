@@ -1,6 +1,6 @@
-<a href="assets/hero-dark.svg#gh-dark-mode-only"><img src="assets/hero-dark.svg" width="1200" height="340" style="max-width:100%;height:auto" fetchpriority="high" alt="Fajrizky, software engineer. OpenCode plugins, 3D maps, and Rust tools."></a> <a href="assets/hero-light.svg#gh-light-mode-only"><img src="assets/hero-light.svg" width="1200" height="340" style="max-width:100%;height:auto" fetchpriority="high" alt="Fajrizky, software engineer. OpenCode plugins, 3D maps, and Rust tools."></a>
+<a href="assets/hero-dark.svg#gh-dark-mode-only"><img src="assets/hero-dark.svg" width="1200" height="340" style="max-width:100%;height:auto" fetchpriority="high" alt="Fajrizky, software engineer. Desktop plugins, Rust tools, and 3D web apps."></a> <a href="assets/hero-light.svg#gh-light-mode-only"><img src="assets/hero-light.svg" width="1200" height="340" style="max-width:100%;height:auto" fetchpriority="high" alt="Fajrizky, software engineer. Desktop plugins, Rust tools, and 3D web apps."></a>
 
-Software engineer in Indonesia. I build OpenCode plugins, Rust desktop tools, and 3D maps from OpenStreetMap. Open to collaboration on developer tooling and open-data mapping.
+Software engineer in Jakarta and Palangka Raya, Indonesia. I build desktop plugins, Rust tools, and 3D web apps. Open to collaboration on developer tooling and creative web projects.
 
 ## Selected work
 

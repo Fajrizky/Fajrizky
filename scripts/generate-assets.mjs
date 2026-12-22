@@ -137,7 +137,7 @@ function buildHero(themeName) {
     })
     .join('\n  ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Fajrizky: OpenCode plugins, 3D maps, and Rust tools.">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Fajrizky: desktop plugins, Rust tools, and 3D web apps.">
 <style>
 ${fontCss(['regular', 'italic'])}
 .serif{font-family:${SERIF_STACK};font-weight:400;}
@@ -146,7 +146,7 @@ ${fontCss(['regular', 'italic'])}
 ${paths}
 <circle cx="${marker[0].toFixed(1)}" cy="${marker[1].toFixed(1)}" r="5.5" fill="${t.accent}"/>
 <text x="64" y="190" class="serif" font-size="176" fill="${t.fg}">Fajrizky</text>
-<text x="64" y="280" class="serif" font-size="44" font-style="italic" fill="${t.fg}">OpenCode plugins, 3D maps, and Rust tools<tspan fill="${t.accent}">.</tspan></text>
+<text x="64" y="280" class="serif" font-size="44" font-style="italic" fill="${t.fg}">Desktop plugins, Rust tools, and 3D web apps<tspan fill="${t.accent}">.</tspan></text>
 <rect x="0.6" y="0.6" width="1198.8" height="338.8" fill="none" stroke="${t.border}" stroke-width="1.2"/>
 </svg>`;
 }
