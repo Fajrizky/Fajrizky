@@ -44,8 +44,8 @@
   <text x="32" y="135" class="mono" font-size="15.5" font-weight="400" fill="#F5F3ED">Playback: remember Song/Video mode across the queue</text>
   <line x1="32" y1="152" x2="558" y2="152" stroke="#1D2127" stroke-width="1"/>
   <text x="32" y="180" class="mono" font-size="14.5" font-weight="500" fill="#C3C8D0">grapedjuice/ytm-rs<tspan fill="#D6FF3F"> #1219</tspan></text>
-  <rect x="508.0" y="165" width="50" height="22" rx="11" fill="#D6FF3F" stroke="none" stroke-width="1"/>
-  <text x="533.0" y="179.7" text-anchor="middle" class="mono" font-size="11" font-weight="500" letter-spacing="1.1" fill="#0A0C07">OPEN</text>
+  <rect x="492.0" y="165" width="66" height="22" rx="11" fill="#F5F3ED" stroke="none" stroke-width="1"/>
+  <text x="525.0" y="179.7" text-anchor="middle" class="mono" font-size="11" font-weight="500" letter-spacing="1.1" fill="#0A0C07">MERGED</text>
   <text x="32" y="207" class="mono" font-size="15.5" font-weight="400" fill="#F5F3ED">Queue drawer: full height beside the floating player bar</text>
   <line x1="32" y1="224" x2="558" y2="224" stroke="#1D2127" stroke-width="1"/>
   <text x="32" y="252" class="mono" font-size="14.5" font-weight="500" fill="#C3C8D0">stablyai/orca<tspan fill="#D6FF3F"> #74145</tspan></text>
