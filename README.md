@@ -21,9 +21,9 @@ A 1:1 3D rebuild of Kelurahan Melawai and Blok M in Jakarta Selatan from OpenStr
 <!-- SIGNALS:START -->
 Last synced: 2026-12-23
 
+- [l0ng-ai/openidea #12489](https://github.com/l0ng-ai/openidea/pull/12489): fix(agents): keep wrapped Mermaid labels inside their node boxes (merged)
 - [l0ng-ai/openidea #12468](https://github.com/l0ng-ai/openidea/pull/12468): fix(php): label attributed PHP inheritors in the chooser (merged)
 - [l0ng-ai/openidea #12456](https://github.com/l0ng-ai/openidea/pull/12456): fix(markdown): keep Mermaid sequence numbers legible in both themes (merged)
-- [slkiser/opencode-quota #641](https://github.com/slkiser/opencode-quota/pull/641): fix(tui): load on OpenCode 2.6.7 without useTerminalDimensions (merged)
 <!-- SIGNALS:END -->
 
 ## Stack
