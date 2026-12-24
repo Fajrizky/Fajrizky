@@ -19,11 +19,11 @@ A 1:1 3D rebuild of Kelurahan Melawai and Blok M in Jakarta Selatan from OpenStr
 ## Open source
 
 <!-- SIGNALS:START -->
-Last synced: 2026-12-23
+Last synced: 2026-12-24
 
-- [l0ng-ai/openidea #12489](https://github.com/l0ng-ai/openidea/pull/12489): fix(agents): keep wrapped Mermaid labels inside their node boxes (merged)
-- [l0ng-ai/openidea #12468](https://github.com/l0ng-ai/openidea/pull/12468): fix(php): label attributed PHP inheritors in the chooser (merged)
-- [l0ng-ai/openidea #12456](https://github.com/l0ng-ai/openidea/pull/12456): fix(markdown): keep Mermaid sequence numbers legible in both themes (merged)
+- [l0ng-ai/openidea #13224](https://github.com/l0ng-ai/openidea/pull/13224): feat(http-client): copy the response body from the viewer (merged)
+- [l0ng-ai/openidea-plugins #1034](https://github.com/l0ng-ai/openidea-plugins/pull/1034): Add fajrizky.obsidian-bridge (merged)
+- [l0ng-ai/openidea #12715](https://github.com/l0ng-ai/openidea/pull/12715): feat(http-client): show response headers as raw text (merged)
 <!-- SIGNALS:END -->
 
 ## Stack
