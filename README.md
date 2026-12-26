@@ -19,7 +19,7 @@ A 1:1 3D rebuild of Kelurahan Melawai and Blok M in Jakarta Selatan from OpenStr
 ## Open source
 
 <!-- SIGNALS:START -->
-Last synced: 2026-12-25
+Last synced: 2026-12-26
 
 - [l0ng-ai/openidea #13224](https://github.com/l0ng-ai/openidea/pull/13224): feat(http-client): copy the response body from the viewer (merged)
 - [l0ng-ai/openidea-plugins #1034](https://github.com/l0ng-ai/openidea-plugins/pull/1034): Add fajrizky.obsidian-bridge (merged)
