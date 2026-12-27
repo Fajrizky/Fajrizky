@@ -19,11 +19,11 @@ A 1:1 3D rebuild of Kelurahan Melawai and Blok M in Jakarta Selatan from OpenStr
 ## Open source
 
 <!-- SIGNALS:START -->
-Last synced: 2026-12-26
+Last synced: 2026-12-27
 
-- [l0ng-ai/openidea #13224](https://github.com/l0ng-ai/openidea/pull/13224): feat(http-client): copy the response body from the viewer (merged)
-- [l0ng-ai/openidea-plugins #1034](https://github.com/l0ng-ai/openidea-plugins/pull/1034): Add fajrizky.obsidian-bridge (merged)
-- [l0ng-ai/openidea #12715](https://github.com/l0ng-ai/openidea/pull/12715): feat(http-client): show response headers as raw text (merged)
+- [l0ng-ai/openidea-plugins #1136](https://github.com/l0ng-ai/openidea-plugins/pull/1136): feat(registry): add fajrizky.gundam 0.2.2 (merged)
+- [slkiser/opencode-quota #670](https://github.com/slkiser/opencode-quota/pull/670): fix(gui): separate composer pill visibility from bottom strip (open)
+- [slkiser/opencode-quota #669](https://github.com/slkiser/opencode-quota/pull/669): fix(gui): keep titlebar quota pill stable during route loading (open)
 <!-- SIGNALS:END -->
 
 ## Stack
