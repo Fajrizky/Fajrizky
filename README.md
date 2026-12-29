@@ -19,11 +19,11 @@ A 1:1 3D rebuild of Kelurahan Melawai and Blok M in Jakarta Selatan from OpenStr
 ## Open source
 
 <!-- SIGNALS:START -->
-Last synced: 2026-12-28
+Last synced: 2026-12-29
 
-- [Fajrizky/openidea-gundam #1](https://github.com/Fajrizky/openidea-gundam/pull/1): \[TEST ONLY\] PRophet review smoke test (open)
-- [crmne/zapfast #1740](https://github.com/crmne/zapfast/pull/1740): build(rpm): package AppStream metadata (open)
-- [l0ng-ai/openidea-plugins #1136](https://github.com/l0ng-ai/openidea-plugins/pull/1136): feat(registry): add fajrizky.gundam 0.2.2 (merged)
+- [l0ng-ai/openidea-plugins #1200](https://github.com/l0ng-ai/openidea-plugins/pull/1200): Update fajrizky.liquid-glass to 1.0.2 (open)
+- [Fajrizky/openidea-gundam #5](https://github.com/Fajrizky/openidea-gundam/pull/5): docs(readme): update screenshots to openidea-gundam project (merged)
+- [Fajrizky/openidea-gundam #4](https://github.com/Fajrizky/openidea-gundam/pull/4): docs(readme): replace SVG mockups with real OpenIDEA screenshots (merged)
 <!-- SIGNALS:END -->
 
 ## Stack
