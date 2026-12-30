@@ -10,6 +10,10 @@ Software engineer in Jakarta and Palangka Raya, Indonesia. I build desktop plugi
 
 An OpenCode plugin and installable PWA for answering permission prompts, switching agents and models, and checking live session status from a phone. It registers the `/mc`, `/interrupt`, `/compact`, `/approve`, and `/deny` commands. Tested against `@opencode/plugin` 2.2.7 and the OpenCode 2.6.1 HTTP API.
 
+### [openidea-obsidian-bridge](https://github.com/Fajrizky/openidea-obsidian-bridge)
+
+An OpenIDEA plugin that brings an Obsidian vault into the IDE: browse and edit notes, capture to daily notes, and use `[[wikilink]]` completion and hover previews. Released as a signed plugin package; it works directly with Markdown files without requiring Obsidian to run.
+
 ### [blok-m-3d](https://github.com/Fajrizky/blok-m-3d)
 
 <a href="https://github.com/Fajrizky/blok-m-3d"><img src="assets/plate-blokm.svg" width="1200" height="280" style="max-width:100%;height:auto" alt="Isometric illustration of city blocks with one landmark tower highlighted in red."></a>
