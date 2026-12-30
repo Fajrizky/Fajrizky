@@ -1,24 +1,16 @@
 <a href="assets/hero-dark.svg#gh-dark-mode-only"><img src="assets/hero-dark.svg" width="1200" height="340" style="max-width:100%;height:auto" fetchpriority="high" alt="Fajrizky, software engineer. Desktop plugins, Rust tools, and 3D web apps."></a> <a href="assets/hero-light.svg#gh-light-mode-only"><img src="assets/hero-light.svg" width="1200" height="340" style="max-width:100%;height:auto" fetchpriority="high" alt="Fajrizky, software engineer. Desktop plugins, Rust tools, and 3D web apps."></a>
 
-Software engineer in Jakarta and Palangka Raya, Indonesia. I build desktop plugins, Rust tools, and 3D web apps. Open to collaboration on developer tooling and creative web projects.
+Software engineer in Jakarta and Palangka Raya, Indonesia. I build Rust tools, desktop software, and creative web projects, and welcome collaboration on developer tooling.
 
 ## Selected work
 
-### [opencode-mobile-control](https://github.com/Fajrizky/opencode-mobile-control)
+### [TeleRush](https://github.com/Fajrizky/telerush)
 
-<a href="https://github.com/Fajrizky/opencode-mobile-control"><img src="assets/plate-mobile.svg" width="1200" height="280" style="max-width:100%;height:auto" alt="Line illustration of a phone showing an OpenCode permission card with an approve button."></a>
+An experimental native desktop client project for Telegram, comparing four UI prototypes against the same synthetic chat history. On Apple Silicon, the leading Rust + Rune + TDLib prototype measured a 58 MiB median physical footprint across 176 launches. Early alpha; platform support varies by prototype.
 
-An OpenCode plugin and installable PWA for answering permission prompts, switching agents and models, and checking live session status from a phone. It registers the `/mc`, `/interrupt`, `/compact`, `/approve`, and `/deny` commands. Tested against `@opencode/plugin` 2.2.7 and the OpenCode 2.6.1 HTTP API.
+### [PRophet](https://github.com/Fajrizky/PRophet)
 
-### [openidea-obsidian-bridge](https://github.com/Fajrizky/openidea-obsidian-bridge)
-
-An OpenIDEA plugin that brings an Obsidian vault into the IDE: browse and edit notes, capture to daily notes, and use `[[wikilink]]` completion and hover previews. Released as a signed plugin package; it works directly with Markdown files without requiring Obsidian to run.
-
-### [blok-m-3d](https://github.com/Fajrizky/blok-m-3d)
-
-<a href="https://github.com/Fajrizky/blok-m-3d"><img src="assets/plate-blokm.svg" width="1200" height="280" style="max-width:100%;height:auto" alt="Isometric illustration of city blocks with one landmark tower highlighted in red."></a>
-
-A 1:1 3D rebuild of Kelurahan Melawai and Blok M in Jakarta Selatan from OpenStreetMap: 1,120 buildings, 381 streets, and 27 green spaces across EN, FR, JP, and ID locales. The engine uses Vue 2, Three.js, GSAP, and Howler, with a zero-dependency Node server and a deterministic GLB generator.
+A read-only Rust CLI and TUI for reviewing GitHub pull requests with AI. It checks diff scope before review, validates findings against changed lines, and supports local reports and CI; it never clones or executes PR code or posts comments to GitHub.
 
 ## Open source
 
