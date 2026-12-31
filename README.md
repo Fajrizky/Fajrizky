@@ -15,11 +15,11 @@ A read-only Rust CLI and TUI for reviewing GitHub pull requests with AI. It chec
 ## Open source
 
 <!-- SIGNALS:START -->
-Last synced: 2026-12-30
+Last synced: 2026-12-31
 
-- [l0ng-ai/openidea-plugins #1200](https://github.com/l0ng-ai/openidea-plugins/pull/1200): Update fajrizky.liquid-glass to 1.0.2 (open)
+- [Fajrizky/telerush #2](https://github.com/Fajrizky/telerush/pull/2): Improve Rune messaging and transfer handling (open)
+- [l0ng-ai/openidea-plugins #1200](https://github.com/l0ng-ai/openidea-plugins/pull/1200): Update fajrizky.liquid-glass to 1.0.2 (merged)
 - [Fajrizky/openidea-gundam #5](https://github.com/Fajrizky/openidea-gundam/pull/5): docs(readme): update screenshots to openidea-gundam project (merged)
-- [Fajrizky/openidea-gundam #4](https://github.com/Fajrizky/openidea-gundam/pull/4): docs(readme): replace SVG mockups with real OpenIDEA screenshots (merged)
 <!-- SIGNALS:END -->
 
 ## Stack
