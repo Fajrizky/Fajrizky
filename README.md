@@ -15,11 +15,11 @@ A read-only Rust CLI and TUI for reviewing GitHub pull requests with AI. It chec
 ## Open source
 
 <!-- SIGNALS:START -->
-Last synced: 2027-01-01
+Last synced: 2027-01-02
 
+- [Fajrizky/opencode-plannotator-remote-sidebar #1](https://github.com/Fajrizky/opencode-plannotator-remote-sidebar/pull/1): Release Plannotator Remote Sidebar 0.3.0-beta.2 (merged)
 - [Fajrizky/telerush #7](https://github.com/Fajrizky/telerush/pull/7): Make transfer failures retryable in Rune (open)
 - [Fajrizky/telerush #4](https://github.com/Fajrizky/telerush/pull/4): Preserve messaging intent in Rune (merged)
-- [Fajrizky/telerush #2](https://github.com/Fajrizky/telerush/pull/2): Improve Rune messaging and transfer handling (open)
 <!-- SIGNALS:END -->
 
 ## Stack
